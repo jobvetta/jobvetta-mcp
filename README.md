@@ -1,5 +1,7 @@
 # Jobvetta MCP Server (`jobvetta-mcp`)
 
+[![jobvetta/jobvetta-mcp MCP server](https://glama.ai/mcp/servers/jobvetta/jobvetta-mcp/badges/score.svg)](https://glama.ai/mcp/servers/jobvetta/jobvetta-mcp)
+
 Official [Model Context Protocol (MCP)](https://modelcontextprotocol.io) server for **[Jobvetta](https://www.jobvetta.com)** - search 6.5M+ live verified employer career-site job postings across 238,000+ companies in 242 countries, inspect company hiring velocity signals, and benchmark live market salaries.
 
 - **npm package**: [`jobvetta-mcp`](https://github.com/jobvetta/jobvetta-mcp)
