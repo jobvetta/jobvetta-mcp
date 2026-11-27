@@ -1,0 +1,20 @@
+runtime: "typescript"
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    required:
+      - apiKey
+    properties:
+      apiKey:
+        type: string
+        title: Jobvetta API Key
+        description: Your Jobvetta API key (jvk_...). Generate a free key (25 calls/day) at https://www.jobvetta.com/api
+  commandFunction: |-
+    (config) => ({
+      command: 'node',
+      args: ['dist/index.js'],
+      env: {
+        JOBVETTA_API_KEY: config.apiKey
+      }
+    })
